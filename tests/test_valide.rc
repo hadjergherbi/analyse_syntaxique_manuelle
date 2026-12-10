@@ -1,0 +1,15 @@
+ROBOT Explorateur
+DEFINE
+    INT distance <- 100;
+    INT etapes;
+    FLOAT vitesse <- 2.5;
+START
+    # calcul avec priorites et parentheses
+    etapes <- (distance - 10) / 5 + 1;
+    vitesse <- vitesse * 2;
+    IF distance >= 50 THEN
+        PRINT(vitesse);
+    ELSE
+        PRINT(etapes);
+    ENDIF
+END

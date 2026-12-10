@@ -1,0 +1,6 @@
+ROBOT Explorateur
+DEFINE
+    INT distance <- 100
+START
+    PRINT(distance);
+END

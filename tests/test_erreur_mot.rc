@@ -1,0 +1,8 @@
+ROBOT Explorateur
+DEFINE
+    INT i;
+START
+    WHILE i < 3 DO
+        i <- i + 1;
+    ENDWHILE
+END

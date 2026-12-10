@@ -1,0 +1,9 @@
+ROBOT Rover2026
+DEFINE
+    INT distance <- 100;
+    FLOAT vitesse;
+START
+    # Calcul de la vitesse
+    vitesse <- 2.5 * 4;
+    PRINT(vitesse);
+END

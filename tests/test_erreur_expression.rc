@@ -1,0 +1,6 @@
+ROBOT Explorateur
+DEFINE
+    FLOAT vitesse;
+START
+    vitesse <- 2.5 * ;
+END
